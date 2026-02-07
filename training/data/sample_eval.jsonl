@@ -1,0 +1,5 @@
+{"input":"I defend.","intent":{"type":"defend","target":null,"item":null,"tone":"cautious"},"narration":{"narration":"You brace for a strike.","npc_dialogue":null,"suggested_actions":["Attack","Defend"]}}
+{"input":"I cast a spell.","intent":{"type":"attack","target":null,"item":null,"tone":"focused"},"narration":{"narration":"Arcane sparks leap from your hands.","npc_dialogue":null,"suggested_actions":["Attack","Defend","Flee"]}}
+{"input":"I search the area.","intent":{"type":"other","target":null,"item":null,"tone":"curious"},"narration":{"narration":"You find tracks in the dirt.","npc_dialogue":null,"suggested_actions":["Follow tracks","Rest"]}}
+{"input":"I use a potion.","intent":{"type":"use_item","target":null,"item":"potion","tone":"practical"},"narration":{"narration":"You recover your strength.","npc_dialogue":null,"suggested_actions":["Continue"]}}
+{"input":"I flee from the fight.","intent":{"type":"flee","target":null,"item":null,"tone":"afraid"},"narration":{"narration":"You retreat to safety.","npc_dialogue":null,"suggested_actions":["Rest","Continue"]}}

@@ -1,0 +1,5 @@
+{"input":"I attack the wolf.","intent":{"type":"attack","target":"wolf","item":null,"tone":"aggressive"},"narration":{"narration":"You swing at the wolf.","npc_dialogue":null,"suggested_actions":["Attack","Defend","Flee"]}}
+{"input":"I drink a potion.","intent":{"type":"use_item","target":null,"item":"potion","tone":"practical"},"narration":{"narration":"You feel better.","npc_dialogue":null,"suggested_actions":["Attack","Defend"]}}
+{"input":"I run away!","intent":{"type":"flee","target":null,"item":null,"tone":"afraid"},"narration":{"narration":"You escape into the trees.","npc_dialogue":null,"suggested_actions":["Catch your breath"]}}
+{"input":"I talk to the merchant.","intent":{"type":"other","target":"merchant","item":null,"tone":"neutral"},"narration":{"narration":"The merchant offers a deal.","npc_dialogue":"Care to trade?","suggested_actions":["Trade","Leave"]}}
+{"input":"I try the locked door.","intent":{"type":"other","target":"locked_door","item":null,"tone":"curious"},"narration":{"narration":"The door resists but reveals a clue.","npc_dialogue":null,"suggested_actions":["Try again","Move on"]}}
